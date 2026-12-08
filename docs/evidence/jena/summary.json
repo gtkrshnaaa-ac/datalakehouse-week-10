@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:54:12.460Z",
+  "generated_at": "2026-12-08T09:10:02.806Z",
   "endpoint": "http://jena:3030/CHEESE/query",
   "dataset": "CHEESE",
   "triple_count": 7744,

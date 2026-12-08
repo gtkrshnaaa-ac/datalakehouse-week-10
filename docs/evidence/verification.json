@@ -1,0 +1,248 @@
+{
+  "generated_at": "2026-12-08T09:10:13.445Z",
+  "environment": {
+    "jena_version": "6.3.0",
+    "arcadedb_version": "26.11.1",
+    "java_runtime": "openjdk version \"21.0.13.1\" 2026-11-17 LTS",
+    "database": "db-07"
+  },
+  "summary": {
+    "total": 29,
+    "passed": 29,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "JENA-01",
+      "area": "Jena runtime",
+      "description": "Fuseki server version",
+      "expected": "6.3.0",
+      "actual": "6.3.0",
+      "passed": true
+    },
+    {
+      "id": "JENA-02",
+      "area": "Jena data",
+      "description": "Triple count in the default graph",
+      "expected": "7744",
+      "actual": "7744",
+      "passed": true
+    },
+    {
+      "id": "JENA-03",
+      "area": "Jena data",
+      "description": "Cheese resources",
+      "expected": "271",
+      "actual": "271",
+      "passed": true
+    },
+    {
+      "id": "JENA-04",
+      "area": "Jena data",
+      "description": "Distinct cheese country resources",
+      "expected": "20",
+      "actual": "20",
+      "passed": true
+    },
+    {
+      "id": "JENA-05",
+      "area": "Jena data",
+      "description": "Countries with an English label",
+      "expected": "18",
+      "actual": "18",
+      "passed": true
+    },
+    {
+      "id": "JENA-06",
+      "area": "Jena data",
+      "description": "PDO certified cheeses",
+      "expected": "192",
+      "actual": "192",
+      "passed": true
+    },
+    {
+      "id": "JENA-07",
+      "area": "Jena data",
+      "description": "PGI certified cheeses",
+      "expected": "39",
+      "actual": "39",
+      "passed": true
+    },
+    {
+      "id": "JENA-08",
+      "area": "Jena query",
+      "description": "English cheese labels",
+      "expected": "310",
+      "actual": "310",
+      "passed": true
+    },
+    {
+      "id": "JENA-09",
+      "area": "Jena query",
+      "description": "Halloumi is typed as a cheese",
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "JENA-10",
+      "area": "Jena query",
+      "description": "Cypriot cheeses",
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "JENA-11",
+      "area": "Jena query",
+      "description": "CONSTRUCT returns a Turtle graph containing Halloumi",
+      "expected": "contains halloumi",
+      "actual": "contains halloumi",
+      "passed": true
+    },
+    {
+      "id": "ARC-01",
+      "area": "ArcadeDB runtime",
+      "description": "ArcadeDB server version",
+      "expected": "26.11.1",
+      "actual": "26.11.1",
+      "passed": true
+    },
+    {
+      "id": "ARC-02",
+      "area": "ArcadeDB graph",
+      "description": "Person vertices",
+      "expected": "6",
+      "actual": "6",
+      "passed": true
+    },
+    {
+      "id": "ARC-03",
+      "area": "ArcadeDB graph",
+      "description": "Movie vertices",
+      "expected": "2",
+      "actual": "2",
+      "passed": true
+    },
+    {
+      "id": "ARC-04",
+      "area": "ArcadeDB graph",
+      "description": "Company vertices",
+      "expected": "2",
+      "actual": "2",
+      "passed": true
+    },
+    {
+      "id": "ARC-05",
+      "area": "ArcadeDB graph",
+      "description": "ACTED_IN edges",
+      "expected": "6",
+      "actual": "6",
+      "passed": true
+    },
+    {
+      "id": "ARC-06",
+      "area": "ArcadeDB graph",
+      "description": "DIRECTED edges",
+      "expected": "4",
+      "actual": "4",
+      "passed": true
+    },
+    {
+      "id": "ARC-07",
+      "area": "ArcadeDB graph",
+      "description": "WORKS_AT edges",
+      "expected": "3",
+      "actual": "3",
+      "passed": true
+    },
+    {
+      "id": "ARC-08",
+      "area": "ArcadeDB graph",
+      "description": "KNOWS edges",
+      "expected": "4",
+      "actual": "4",
+      "passed": true
+    },
+    {
+      "id": "ARC-09",
+      "area": "ArcadeDB graph",
+      "description": "Total edges",
+      "expected": "17",
+      "actual": "17",
+      "passed": true
+    },
+    {
+      "id": "ARC-10",
+      "area": "Cypher query",
+      "description": "ACTED_IN rows",
+      "expected": "6",
+      "actual": "6",
+      "passed": true
+    },
+    {
+      "id": "ARC-11",
+      "area": "Cypher query",
+      "description": "Two-hop KNOWS rows",
+      "expected": "2",
+      "actual": "2",
+      "passed": true
+    },
+    {
+      "id": "ARC-12",
+      "area": "Cypher query",
+      "description": "People without an ACTED_IN edge",
+      "expected": "3",
+      "actual": "3",
+      "passed": true
+    },
+    {
+      "id": "ARC-13",
+      "area": "Cypher query",
+      "description": "Actors per movie",
+      "expected": "3,3",
+      "actual": "3,3",
+      "passed": true
+    },
+    {
+      "id": "ARC-14",
+      "area": "Cypher query",
+      "description": "Variable-length reachable rows",
+      "expected": "4",
+      "actual": "4",
+      "passed": true
+    },
+    {
+      "id": "ARC-15",
+      "area": "Cypher query",
+      "description": "Average birth year",
+      "expected": "1962.6667",
+      "actual": "1962.6667",
+      "passed": true
+    },
+    {
+      "id": "ARC-16",
+      "area": "Cypher query",
+      "description": "Parameterised query rows",
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "ARC-17",
+      "area": "ArcadeDB schema",
+      "description": "Property indexes exist",
+      "expected": "Person[name], Movie[title], Company[name]",
+      "actual": "Person[name], Movie[title], Company[name]",
+      "passed": true
+    },
+    {
+      "id": "ARC-18",
+      "area": "Cypher mutation",
+      "description": "Person count after temporary MERGE and DELETE",
+      "expected": "6",
+      "actual": "6",
+      "passed": true
+    }
+  ]
+}
