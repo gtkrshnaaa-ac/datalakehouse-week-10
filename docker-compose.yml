@@ -6,6 +6,7 @@ services:
       context: ./docker/jena
       args:
         JENA_VERSION: "6.3.0"
+        FUSEKI_VERSION: "6.3.0"
     image: dlh10-jena:6.3.0
     container_name: dlh10-jena
     restart: unless-stopped
@@ -53,6 +54,31 @@ services:
       timeout: 5s
       retries: 24
       start_period: 20s
+    networks:
+      - lab
+
+  tools:
+    image: node:24-alpine
+    profiles: ["tools"]
+    user: "1000:1000"
+    working_dir: /workspace
+    environment:
+      JENA_URL: http://jena:3030
+      ARCADEDB_URL: http://arcadedb:2480
+      ARCADEDB_ROOT_PASSWORD: "${ARCADEDB_ROOT_PASSWORD:-arcadedb-lab-07}"
+      EVIDENCE_DIR: /workspace/docs/evidence
+    volumes:
+      - ./scripts:/workspace/scripts:ro
+      - ./lab:/workspace/lab:ro
+      - ./docs/evidence:/workspace/docs/evidence
+    cpus: "${TOOLS_CPUS:?run ./deploy.sh to generate runtime limits}"
+    mem_limit: "${TOOLS_MEM_MB:?run ./deploy.sh to generate runtime limits}m"
+    memswap_limit: "${TOOLS_MEM_MB:?run ./deploy.sh to generate runtime limits}m"
+    depends_on:
+      jena:
+        condition: service_healthy
+      arcadedb:
+        condition: service_healthy
     networks:
       - lab
 
