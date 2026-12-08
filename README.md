@@ -179,6 +179,11 @@ is in [`docs/architecture.md`](docs/architecture.md).
 
 ### 5.2 ArcadeDB path
 
+The lecture installs ArcadeDB from a binary archive and starts it with
+`server.sh`. This laboratory uses the official ArcadeDB 26.11.1 container image,
+which runs the same server, Studio, and HTTP API. The first-run password prompt
+is replaced by a non-interactive setting so the deployment remains reproducible.
+
 1. Start the pinned ArcadeDB 26.11.1 image with a generated local password.
 2. Drop and recreate database `db-07`.
 3. Create the Person, Movie, and Company vertex types and the ACTED_IN,

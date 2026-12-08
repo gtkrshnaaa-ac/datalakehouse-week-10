@@ -64,6 +64,13 @@ not a complete or authoritative film database.
 
 ## Provisioning
 
+The lecture installs ArcadeDB from a binary archive and starts it with
+`server.sh`. This laboratory uses the official `arcadedata/arcadedb:26.11.1`
+image, which runs the same server and Studio at the same release. The first-run
+interactive root password prompt is replaced by
+`-Darcadedb.server.rootPassword` in `ARCADEDB_SETTINGS`, so `deploy.sh` remains
+non-interactive while keeping the same authentication model.
+
 `deploy.sh` starts ArcadeDB, then runs `scripts/arcadedb-bootstrap.mjs` in the
 tools container. The bootstrap performs a deterministic rebuild:
 

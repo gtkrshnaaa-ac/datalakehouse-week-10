@@ -29,6 +29,11 @@ the number of cheese resources.
 
 ## Storage and serving model
 
+The lecture starts from a local Apache Jena binary distribution. The container
+installs the same upstream Jena and Fuseki archives, so `tdb2.tdbloader`,
+`tdb2.tdbquery`, and `fuseki-server` behave as documented. The difference is the
+execution boundary: the tools run inside a Java 21 image instead of the host.
+
 TDB2 stores the graph in a transactional, indexed B-tree layout under
 `/data/tdb2`. Fuseki opens the same TDB2 directory and exposes it as the
 `/CHEESE` dataset. TDB2 takes an exclusive process lock on the directory, so the
