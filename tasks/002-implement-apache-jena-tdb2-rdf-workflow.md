@@ -2,7 +2,7 @@
 id: "002"
 title: "Implement Apache Jena TDB2 RDF workflow"
 type: "feature"
-status: "in-progress"
+status: "done"
 created_at: "2026-12-08"
 updated_at: "2026-12-08"
 ---
@@ -13,12 +13,12 @@ updated_at: "2026-12-08"
 Load the Apache Jena cheese dataset into TDB2 and expose it through Fuseki. Provide a SPARQL query catalogue that covers the lecture baseline and the principal RDF query forms, with reproducible result evidence.
 
 ## Acceptance Criteria
-- [ ] Cheese dataset is pinned with a checksum and license attribution
-- [ ] TDB2 loads the dataset and serves `/CHEESE` over Fuseki
-- [ ] SPARQL catalogue covers SELECT, ASK, CONSTRUCT, aggregation, OPTIONAL, and filtering
-- [ ] `tdb2.tdbquery` output reproduces the lecture baseline
-- [ ] HTTP evidence exporter writes JSON and Turtle results
-- [ ] Fuseki endpoints pass automated checks
+- [x] Cheese dataset is pinned with a checksum and license attribution
+- [x] TDB2 loads the dataset and serves `/CHEESE` over Fuseki
+- [x] SPARQL catalogue covers SELECT, ASK, CONSTRUCT, aggregation, OPTIONAL, and filtering
+- [x] `tdb2.tdbquery` output reproduces the lecture baseline
+- [x] HTTP evidence exporter writes JSON and Turtle results
+- [x] Fuseki endpoints pass automated checks
 
 ## Context / Notes
 - Target files: `lab/jena/`, `scripts/jena-evidence.mjs`, `docker-compose.yml`, `deploy.sh`
