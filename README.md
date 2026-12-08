@@ -375,6 +375,9 @@ capture hides the optional toast and documents the limitation in
 ├── LICENSE
 ├── THIRD_PARTY_NOTICES.md
 ├── CITATION.cff
+├── lecturer-notes/
+│   ├── README.md
+│   └── lecture-notes-07--ApacheJena-n-ArcadeDB.pdf
 ├── docker-compose.yml
 ├── deploy.sh
 ├── redeploy.sh
@@ -518,5 +521,7 @@ Its source, checksum, and attribution are recorded in
 Apache Jena, Apache Fuseki, ArcadeDB, Playwright, and their container images
 retain their own licenses. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
-The lecture notes PDF is course material and is not redistributed in this
-repository.
+The week 10 lecture notes PDF is included in `lecturer-notes/` as the course
+source for this laboratory. Copyright remains with the author, and the PDF is
+not covered by the MIT License. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)
+and [`lecturer-notes/README.md`](lecturer-notes/README.md).

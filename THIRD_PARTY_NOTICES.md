@@ -62,7 +62,16 @@ license files distributed with each component.
 
 ## Lecture notes
 
-The week 10 lecture notes PDF is course material from Universitas Teknologi
-Digital Indonesia. It is not redistributed in this repository. The laboratory
-implements the exercises described in the notes and cites the notes in the
-README.
+- Document: `lecturer-notes/lecture-notes-07--ApacheJena-n-ArcadeDB.pdf`
+- Title: RDF Graph Menggunakan Apache Jena dan Property Graph Menggunakan
+  ArcadeDB
+- Author: Dr. Bambang Purnomosidi D. P.
+- Course: Data Lakehouse, Magister Teknologi Informasi, Universitas Teknologi
+  Digital Indonesia
+- Last updated by the author: 19 May 2026
+- Pages: 7
+- SHA-256: `c802508199a33cac5725722f26d4759f689f5a92b89331878f037ccb47d467db`
+
+The PDF is included for course reference. Copyright remains with the author and
+the document is not covered by the MIT License. The laboratory implements the
+exercises described in the notes and cites the notes in the README.

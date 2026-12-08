@@ -14,8 +14,10 @@ The laboratory is designed for a Linux host with:
 No JDK, Node.js, Playwright browser, Jena distribution, or ArcadeDB binary is
 installed on the host. Every service and tool runs in a container.
 
-The lecturer notes PDF is intentionally excluded from version control. The
-laboratory data and query catalogue are self-contained in this repository.
+The lecturer notes PDF is included under `lecturer-notes/` for course reference.
+It documents the source exercises, but it is not required to build or run the
+stack. The laboratory data and query catalogue are self-contained in this
+repository.
 
 ## First deployment
 
