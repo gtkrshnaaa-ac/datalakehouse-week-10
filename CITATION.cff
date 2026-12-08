@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "RDF and Property Graph Laboratory with Apache Jena TDB2 and ArcadeDB"
+message: "If you reference this laboratory, cite the repository URL and the author."
+type: software
+authors:
+  - name: "gtkrshnaaa"
+date-released: "2026-12-08"
+url: "https://github.com/gtkrshnaaa-ac/datalakehouse-week-10"
+repository-code: "https://github.com/gtkrshnaaa-ac/datalakehouse-week-10"
+license: MIT
+keywords:
+  - RDF
+  - SPARQL
+  - Apache Jena
+  - TDB2
+  - Fuseki
+  - property graph
+  - OpenCypher
+  - ArcadeDB
+  - data lakehouse
