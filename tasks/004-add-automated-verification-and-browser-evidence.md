@@ -2,7 +2,7 @@
 id: "004"
 title: "Add automated verification and browser evidence"
 type: "test"
-status: "in-progress"
+status: "done"
 created_at: "2026-12-08"
 updated_at: "2026-12-08"
 ---
@@ -13,12 +13,12 @@ updated_at: "2026-12-08"
 Add a deterministic verification suite that runs inside Docker, asserts the state of both graph databases, and captures documented browser evidence from Fuseki and ArcadeDB Studio.
 
 ## Acceptance Criteria
-- [ ] Gated assertions cover Jena and ArcadeDB counts and query semantics
-- [ ] Playwright captures eight 1920x1080 JPEG screenshots
-- [ ] Screenshot manifest records dimensions, sizes, and SHA-256 digests
-- [ ] `test.sh` runs the full suite inside Docker
-- [ ] Verification report is generated with every check passing
-- [ ] No probe or temporary browser artifacts remain
+- [x] Gated assertions cover Jena and ArcadeDB counts and query semantics
+- [x] Playwright captures eight 1920x1080 JPEG screenshots
+- [x] Screenshot manifest records dimensions, sizes, and SHA-256 digests
+- [x] `test.sh` runs the full suite inside Docker
+- [x] Verification report is generated with every check passing
+- [x] No probe or temporary browser artifacts remain
 
 ## Context / Notes
 - Target files: `tests/`, `test.sh`, `docker/playwright/`, `docs/evidence/`
