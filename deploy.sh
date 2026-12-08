@@ -48,6 +48,10 @@ docker compose pull --quiet arcadedb
 echo "[*] Starting the graph services"
 docker compose up -d --wait --wait-timeout 180 jena arcadedb
 
+echo "[*] Provisioning the ArcadeDB movie graph in db-07"
+mkdir -p docs/evidence/arcadedb
+docker compose --profile tools run --rm --no-deps tools node scripts/arcadedb-bootstrap.mjs
+
 echo
 docker compose ps
 echo
