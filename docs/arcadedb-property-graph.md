@@ -110,7 +110,7 @@ response to `docs/evidence/arcadedb`.
 | `q19-list-functions.cypher` | collect, size, head, last | Summarise each actor's films | 3 |
 | `q20-graph-functions.cypher` | labels, type, keys | Inspect graph element metadata | 5 |
 | `q21-company-headcount.cypher` | collect, count | List staff and headcount per company | 1 |
-| `q22-graph-overview.cypher` | full pattern | Return all vertices and edges for visualisation | 17 |
+| `q22-graph-overview.cypher` | full pattern | Return all 17 edges and their endpoints for visualisation | 17 |
 | `q23-variable-length.cypher` | variable-length path | Reach people within one or two KNOWS hops | 4 |
 
 A parameterised query is also executed with the `params` object:
@@ -208,7 +208,12 @@ subsequent `WHERE` filter.
 The Studio graph view uses `q22-graph-overview.cypher`, which returns whole
 vertices and edges rather than scalar columns. The table view is useful for
 tabular answers, and the graph view is useful for structural inspection of the
-same result.
+same result. Because `q22` projects edges, it returns the nine vertices that
+participate in at least one relationship. Village Roadshow Pictures has no
+relationships in this dataset, so it is counted in the schema view but does not
+appear in the edge projection. This is a deliberate example of an orphan vertex
+and a reminder that schema counts and traversal results answer different
+questions.
 
 ## Reproduction
 

@@ -41,7 +41,7 @@ artifact. The exit code is non-zero if any assertion or screenshot check fails.
 | Jena runtime and data | 7 | Fuseki 6.3.0, 7,744 triples, 271 cheeses |
 | Jena query semantics | 4 | English labels, ASK, CONSTRUCT, Cyprus |
 | ArcadeDB runtime and graph | 9 | 26.11.1, 6 people, 17 edges |
-| Cypher query semantics | 8 | OPTIONAL nulls, variable-length paths, parameters |
+| Cypher query semantics | 7 | OPTIONAL nulls, variable-length paths, parameters |
 | ArcadeDB schema | 1 | Person, Movie, and Company indexes |
 | Mutation lifecycle | 1 | Temporary MERGE and DELETE leaves 6 people |
 
