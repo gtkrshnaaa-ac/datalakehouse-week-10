@@ -1,0 +1,26 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "actor": "Carrie-Anne Moss",
+      "movieCount": 2,
+      "firstMovie": "The Matrix",
+      "lastMovie": "The Matrix Reloaded"
+    },
+    {
+      "actor": "Keanu Reeves",
+      "movieCount": 2,
+      "firstMovie": "The Matrix",
+      "lastMovie": "The Matrix Reloaded"
+    },
+    {
+      "actor": "Laurence Fishburne",
+      "movieCount": 2,
+      "firstMovie": "The Matrix",
+      "lastMovie": "The Matrix Reloaded"
+    }
+  ],
+  "limit": 20000,
+  "returned": 3,
+  "truncated": false
+}

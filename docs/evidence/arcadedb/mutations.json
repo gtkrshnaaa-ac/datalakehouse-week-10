@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-12-08T08:54:09.330Z",
+  "database": "db-07",
+  "steps": [
+    {
+      "step": "merge-person",
+      "query": "MERGE (p:Person {name: 'Grace Hopper'}) ON CREATE SET p.created = true, p.visits = 1 ON MATCH SET p.visits = p.visits + 1 RETURN p.name AS name, p.visits AS visits",
+      "payload": {
+        "user": "root",
+        "result": [
+          {
+            "name": "Grace Hopper",
+            "visits": 1
+          }
+        ],
+        "stats": {
+          "nodesCreated": 1,
+          "nodesDeleted": 0,
+          "relationshipsCreated": 0,
+          "relationshipsDeleted": 0,
+          "propertiesSet": 3,
+          "labelsAdded": 1,
+          "labelsRemoved": 0,
+          "indexesAdded": 0,
+          "indexesRemoved": 0,
+          "constraintsAdded": 0,
+          "constraintsRemoved": 0,
+          "containsUpdates": true
+        },
+        "limit": 20000,
+        "returned": 1,
+        "truncated": false
+      }
+    },
+    {
+      "step": "merge-relationship",
+      "query": "MATCH (p:Person {name: 'Grace Hopper'}), (k:Person {name: 'Keanu Reeves'}) MERGE (p)-[r:KNOWS]->(k) ON CREATE SET r.since = 2026 RETURN type(r) AS type, r.since AS since",
+      "payload": {
+        "user": "root",
+        "result": [
+          {
+            "type": "KNOWS",
+            "since": 2026
+          }
+        ],
+        "stats": {
+          "nodesCreated": 0,
+          "nodesDeleted": 0,
+          "relationshipsCreated": 1,
+          "relationshipsDeleted": 0,
+          "propertiesSet": 1,
+          "labelsAdded": 0,
+          "labelsRemoved": 0,
+          "indexesAdded": 0,
+          "indexesRemoved": 0,
+          "constraintsAdded": 0,
+          "constraintsRemoved": 0,
+          "containsUpdates": true
+        },
+        "limit": 20000,
+        "returned": 1,
+        "truncated": false
+      }
+    },
+    {
+      "step": "set-property",
+      "query": "MATCH (p:Person {name: 'Grace Hopper'}) SET p.visits = p.visits + 1 RETURN p.name AS name, p.visits AS visits",
+      "payload": {
+        "user": "root",
+        "result": [
+          {
+            "name": "Grace Hopper",
+            "visits": 2
+          }
+        ],
+        "stats": {
+          "nodesCreated": 0,
+          "nodesDeleted": 0,
+          "relationshipsCreated": 0,
+          "relationshipsDeleted": 0,
+          "propertiesSet": 1,
+          "labelsAdded": 0,
+          "labelsRemoved": 0,
+          "indexesAdded": 0,
+          "indexesRemoved": 0,
+          "constraintsAdded": 0,
+          "constraintsRemoved": 0,
+          "containsUpdates": true
+        },
+        "limit": 20000,
+        "returned": 1,
+        "truncated": false
+      }
+    },
+    {
+      "step": "detach-delete",
+      "query": "MATCH (p:Person {name: 'Grace Hopper'}) DETACH DELETE p",
+      "payload": {
+        "user": "root",
+        "result": [],
+        "stats": {
+          "nodesCreated": 0,
+          "nodesDeleted": 1,
+          "relationshipsCreated": 0,
+          "relationshipsDeleted": 1,
+          "propertiesSet": 0,
+          "labelsAdded": 0,
+          "labelsRemoved": 0,
+          "indexesAdded": 0,
+          "indexesRemoved": 0,
+          "constraintsAdded": 0,
+          "constraintsRemoved": 0,
+          "containsUpdates": true
+        },
+        "limit": 20000,
+        "returned": 0,
+        "truncated": false
+      }
+    }
+  ],
+  "final_person_count": 6
+}

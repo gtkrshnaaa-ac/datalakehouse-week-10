@@ -1,0 +1,24 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "movie": "The Matrix",
+      "actors": [
+        "Laurence Fishburne",
+        "Carrie-Anne Moss",
+        "Keanu Reeves"
+      ]
+    },
+    {
+      "movie": "The Matrix Reloaded",
+      "actors": [
+        "Laurence Fishburne",
+        "Carrie-Anne Moss",
+        "Keanu Reeves"
+      ]
+    }
+  ],
+  "limit": 20000,
+  "returned": 2,
+  "truncated": false
+}

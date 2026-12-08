@@ -1,0 +1,32 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "name": "Carrie-Anne Moss",
+      "born": 1967
+    },
+    {
+      "name": "Joel Silver",
+      "born": 1952
+    },
+    {
+      "name": "Keanu Reeves",
+      "born": 1964
+    },
+    {
+      "name": "Lana Wachowski",
+      "born": 1965
+    },
+    {
+      "name": "Laurence Fishburne",
+      "born": 1961
+    },
+    {
+      "name": "Lilly Wachowski",
+      "born": 1967
+    }
+  ],
+  "limit": 20000,
+  "returned": 6,
+  "truncated": false
+}

@@ -1,0 +1,16 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "movie": "The Matrix",
+      "actorCount": 3
+    },
+    {
+      "movie": "The Matrix Reloaded",
+      "actorCount": 3
+    }
+  ],
+  "limit": 20000,
+  "returned": 2,
+  "truncated": false
+}

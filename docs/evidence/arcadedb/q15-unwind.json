@@ -1,0 +1,16 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "year": 1999,
+      "movie": "The Matrix"
+    },
+    {
+      "year": 2003,
+      "movie": "The Matrix Reloaded"
+    }
+  ],
+  "limit": 20000,
+  "returned": 2,
+  "truncated": false
+}

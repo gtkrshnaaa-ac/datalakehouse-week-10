@@ -1,0 +1,18 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "company": "Warner Bros.",
+      "department": "Directing",
+      "employees": 2
+    },
+    {
+      "company": "Warner Bros.",
+      "department": "Production",
+      "employees": 1
+    }
+  ],
+  "limit": 20000,
+  "returned": 2,
+  "truncated": false
+}

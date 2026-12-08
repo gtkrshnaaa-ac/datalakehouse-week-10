@@ -1,0 +1,14 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "total": 6,
+      "earliestBirth": 1952,
+      "latestBirth": 1967,
+      "averageBirth": 1962.6666666666667
+    }
+  ],
+  "limit": 20000,
+  "returned": 1,
+  "truncated": false
+}

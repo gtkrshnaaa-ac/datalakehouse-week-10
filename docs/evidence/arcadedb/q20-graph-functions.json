@@ -1,0 +1,68 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "actor": "Carrie-Anne Moss",
+      "labels": [
+        "Person"
+      ],
+      "relationship": "ACTED_IN",
+      "movieKeys": [
+        "title",
+        "released",
+        "budget"
+      ]
+    },
+    {
+      "actor": "Carrie-Anne Moss",
+      "labels": [
+        "Person"
+      ],
+      "relationship": "ACTED_IN",
+      "movieKeys": [
+        "title",
+        "released",
+        "budget"
+      ]
+    },
+    {
+      "actor": "Keanu Reeves",
+      "labels": [
+        "Person"
+      ],
+      "relationship": "ACTED_IN",
+      "movieKeys": [
+        "title",
+        "released",
+        "budget"
+      ]
+    },
+    {
+      "actor": "Keanu Reeves",
+      "labels": [
+        "Person"
+      ],
+      "relationship": "ACTED_IN",
+      "movieKeys": [
+        "title",
+        "released",
+        "budget"
+      ]
+    },
+    {
+      "actor": "Laurence Fishburne",
+      "labels": [
+        "Person"
+      ],
+      "relationship": "ACTED_IN",
+      "movieKeys": [
+        "title",
+        "released",
+        "budget"
+      ]
+    }
+  ],
+  "limit": 20000,
+  "returned": 5,
+  "truncated": false
+}

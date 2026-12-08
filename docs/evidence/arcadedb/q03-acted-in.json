@@ -1,0 +1,38 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "actor": "Carrie-Anne Moss",
+      "role": "Trinity",
+      "movie": "The Matrix"
+    },
+    {
+      "actor": "Keanu Reeves",
+      "role": "Neo",
+      "movie": "The Matrix"
+    },
+    {
+      "actor": "Laurence Fishburne",
+      "role": "Morpheus",
+      "movie": "The Matrix"
+    },
+    {
+      "actor": "Carrie-Anne Moss",
+      "role": "Trinity",
+      "movie": "The Matrix Reloaded"
+    },
+    {
+      "actor": "Keanu Reeves",
+      "role": "Neo",
+      "movie": "The Matrix Reloaded"
+    },
+    {
+      "actor": "Laurence Fishburne",
+      "role": "Morpheus",
+      "movie": "The Matrix Reloaded"
+    }
+  ],
+  "limit": 20000,
+  "returned": 6,
+  "truncated": false
+}

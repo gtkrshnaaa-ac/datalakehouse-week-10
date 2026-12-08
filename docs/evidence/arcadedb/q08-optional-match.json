@@ -1,0 +1,44 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "person": "Carrie-Anne Moss",
+      "movie": "The Matrix"
+    },
+    {
+      "person": "Carrie-Anne Moss",
+      "movie": "The Matrix Reloaded"
+    },
+    {
+      "person": "Joel Silver",
+      "movie": null
+    },
+    {
+      "person": "Keanu Reeves",
+      "movie": "The Matrix"
+    },
+    {
+      "person": "Keanu Reeves",
+      "movie": "The Matrix Reloaded"
+    },
+    {
+      "person": "Lana Wachowski",
+      "movie": null
+    },
+    {
+      "person": "Laurence Fishburne",
+      "movie": "The Matrix"
+    },
+    {
+      "person": "Laurence Fishburne",
+      "movie": "The Matrix Reloaded"
+    },
+    {
+      "person": "Lilly Wachowski",
+      "movie": null
+    }
+  ],
+  "limit": 20000,
+  "returned": 9,
+  "truncated": false
+}

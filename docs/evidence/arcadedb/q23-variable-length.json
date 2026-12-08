@@ -1,0 +1,24 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "reachable": "Carrie-Anne Moss",
+      "hops": 1
+    },
+    {
+      "reachable": "Lana Wachowski",
+      "hops": 1
+    },
+    {
+      "reachable": "Laurence Fishburne",
+      "hops": 2
+    },
+    {
+      "reachable": "Lilly Wachowski",
+      "hops": 2
+    }
+  ],
+  "limit": 20000,
+  "returned": 4,
+  "truncated": false
+}

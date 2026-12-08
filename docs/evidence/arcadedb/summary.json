@@ -1,0 +1,148 @@
+{
+  "generated_at": "2026-12-08T08:54:08.184Z",
+  "database": "db-07",
+  "queries": [
+    {
+      "file": "q01-all-people.cypher",
+      "evidence": "q01-all-people.json",
+      "returned": 6,
+      "truncated": false
+    },
+    {
+      "file": "q02-filter-born.cypher",
+      "evidence": "q02-filter-born.json",
+      "returned": 4,
+      "truncated": false
+    },
+    {
+      "file": "q03-acted-in.cypher",
+      "evidence": "q03-acted-in.json",
+      "returned": 6,
+      "truncated": false
+    },
+    {
+      "file": "q04-directed.cypher",
+      "evidence": "q04-directed.json",
+      "returned": 4,
+      "truncated": false
+    },
+    {
+      "file": "q05-works-at.cypher",
+      "evidence": "q05-works-at.json",
+      "returned": 3,
+      "truncated": false
+    },
+    {
+      "file": "q06-knows.cypher",
+      "evidence": "q06-knows.json",
+      "returned": 4,
+      "truncated": false
+    },
+    {
+      "file": "q07-multi-hop.cypher",
+      "evidence": "q07-multi-hop.json",
+      "returned": 2,
+      "truncated": false
+    },
+    {
+      "file": "q08-optional-match.cypher",
+      "evidence": "q08-optional-match.json",
+      "returned": 9,
+      "truncated": false
+    },
+    {
+      "file": "q09-sort-limit.cypher",
+      "evidence": "q09-sort-limit.json",
+      "returned": 4,
+      "truncated": false
+    },
+    {
+      "file": "q10-count-people.cypher",
+      "evidence": "q10-count-people.json",
+      "returned": 1,
+      "truncated": false
+    },
+    {
+      "file": "q11-birth-aggregates.cypher",
+      "evidence": "q11-birth-aggregates.json",
+      "returned": 1,
+      "truncated": false
+    },
+    {
+      "file": "q12-company-department.cypher",
+      "evidence": "q12-company-department.json",
+      "returned": 2,
+      "truncated": false
+    },
+    {
+      "file": "q13-collect-actors.cypher",
+      "evidence": "q13-collect-actors.json",
+      "returned": 2,
+      "truncated": false
+    },
+    {
+      "file": "q14-with-aggregation.cypher",
+      "evidence": "q14-with-aggregation.json",
+      "returned": 2,
+      "truncated": false
+    },
+    {
+      "file": "q15-unwind.cypher",
+      "evidence": "q15-unwind.json",
+      "returned": 2,
+      "truncated": false
+    },
+    {
+      "file": "q16-pattern-predicate.cypher",
+      "evidence": "q16-pattern-predicate.json",
+      "returned": 3,
+      "truncated": false
+    },
+    {
+      "file": "q17-case.cypher",
+      "evidence": "q17-case.json",
+      "returned": 6,
+      "truncated": false
+    },
+    {
+      "file": "q18-string-functions.cypher",
+      "evidence": "q18-string-functions.json",
+      "returned": 6,
+      "truncated": false
+    },
+    {
+      "file": "q19-list-functions.cypher",
+      "evidence": "q19-list-functions.json",
+      "returned": 3,
+      "truncated": false
+    },
+    {
+      "file": "q20-graph-functions.cypher",
+      "evidence": "q20-graph-functions.json",
+      "returned": 5,
+      "truncated": false
+    },
+    {
+      "file": "q21-company-headcount.cypher",
+      "evidence": "q21-company-headcount.json",
+      "returned": 1,
+      "truncated": false
+    },
+    {
+      "file": "q22-graph-overview.cypher",
+      "evidence": "q22-graph-overview.json",
+      "returned": 17,
+      "truncated": false
+    },
+    {
+      "file": "q23-variable-length.cypher",
+      "evidence": "q23-variable-length.json",
+      "returned": 4,
+      "truncated": false
+    }
+  ],
+  "parameterized": {
+    "evidence": "parameterized.json",
+    "returned": 1
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "name": "Carrie-Anne Moss",
+      "cohort": "born after 1965"
+    },
+    {
+      "name": "Joel Silver",
+      "cohort": "born before 1963"
+    },
+    {
+      "name": "Keanu Reeves",
+      "cohort": "born 1963-1965"
+    },
+    {
+      "name": "Lana Wachowski",
+      "cohort": "born 1963-1965"
+    },
+    {
+      "name": "Laurence Fishburne",
+      "cohort": "born before 1963"
+    },
+    {
+      "name": "Lilly Wachowski",
+      "cohort": "born after 1965"
+    }
+  ],
+  "limit": 20000,
+  "returned": 6,
+  "truncated": false
+}

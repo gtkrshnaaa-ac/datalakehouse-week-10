@@ -1,0 +1,24 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "name": "Carrie-Anne Moss",
+      "born": 1967
+    },
+    {
+      "name": "Lilly Wachowski",
+      "born": 1967
+    },
+    {
+      "name": "Lana Wachowski",
+      "born": 1965
+    },
+    {
+      "name": "Keanu Reeves",
+      "born": 1964
+    }
+  ],
+  "limit": 20000,
+  "returned": 4,
+  "truncated": false
+}

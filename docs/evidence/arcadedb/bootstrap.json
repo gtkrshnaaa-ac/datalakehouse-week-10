@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-08T08:53:59.192Z",
+  "database": "db-07",
+  "statements": {
+    "schema": 19,
+    "data": 27,
+    "indexes": 3
+  },
+  "counts": {
+    "Person": 6,
+    "Movie": 2,
+    "Company": 2,
+    "ACTED_IN": 6,
+    "DIRECTED": 4,
+    "WORKS_AT": 3,
+    "KNOWS": 4
+  }
+}

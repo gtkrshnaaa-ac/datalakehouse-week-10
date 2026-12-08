@@ -1,0 +1,28 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "person": "Carrie-Anne Moss",
+      "acquaintance": "Laurence Fishburne",
+      "since": 1999
+    },
+    {
+      "person": "Keanu Reeves",
+      "acquaintance": "Carrie-Anne Moss",
+      "since": 1999
+    },
+    {
+      "person": "Keanu Reeves",
+      "acquaintance": "Lana Wachowski",
+      "since": 1999
+    },
+    {
+      "person": "Lana Wachowski",
+      "acquaintance": "Lilly Wachowski",
+      "since": 1967
+    }
+  ],
+  "limit": 20000,
+  "returned": 4,
+  "truncated": false
+}

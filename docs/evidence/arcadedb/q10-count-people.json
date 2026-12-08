@@ -1,0 +1,11 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "totalPeople": 6
+    }
+  ],
+  "limit": 20000,
+  "returned": 1,
+  "truncated": false
+}

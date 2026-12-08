@@ -1,0 +1,24 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "director": "Lana Wachowski",
+      "movie": "The Matrix"
+    },
+    {
+      "director": "Lilly Wachowski",
+      "movie": "The Matrix"
+    },
+    {
+      "director": "Lana Wachowski",
+      "movie": "The Matrix Reloaded"
+    },
+    {
+      "director": "Lilly Wachowski",
+      "movie": "The Matrix Reloaded"
+    }
+  ],
+  "limit": 20000,
+  "returned": 4,
+  "truncated": false
+}

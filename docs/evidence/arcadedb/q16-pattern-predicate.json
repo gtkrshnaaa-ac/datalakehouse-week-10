@@ -1,0 +1,17 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "person": "Carrie-Anne Moss"
+    },
+    {
+      "person": "Keanu Reeves"
+    },
+    {
+      "person": "Lana Wachowski"
+    }
+  ],
+  "limit": 20000,
+  "returned": 3,
+  "truncated": false
+}

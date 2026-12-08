@@ -1,0 +1,23 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "person": "Joel Silver",
+      "company": "Warner Bros.",
+      "department": "Production"
+    },
+    {
+      "person": "Lana Wachowski",
+      "company": "Warner Bros.",
+      "department": "Directing"
+    },
+    {
+      "person": "Lilly Wachowski",
+      "company": "Warner Bros.",
+      "department": "Directing"
+    }
+  ],
+  "limit": 20000,
+  "returned": 3,
+  "truncated": false
+}

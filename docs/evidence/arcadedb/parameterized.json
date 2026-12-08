@@ -1,0 +1,19 @@
+{
+  "query": "MATCH (p:Person) WHERE p.name = $name AND p.born >= $minBorn RETURN p.name AS name, p.born AS born",
+  "params": {
+    "name": "Keanu Reeves",
+    "minBorn": 1960
+  },
+  "payload": {
+    "user": "root",
+    "result": [
+      {
+        "name": "Keanu Reeves",
+        "born": 1964
+      }
+    ],
+    "limit": 20000,
+    "returned": 1,
+    "truncated": false
+  }
+}

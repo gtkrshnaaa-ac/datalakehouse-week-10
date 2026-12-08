@@ -1,0 +1,38 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "name": "Carrie-Anne Moss",
+      "upperName": "CARRIE-ANNE MOSS",
+      "initials": "Car"
+    },
+    {
+      "name": "Joel Silver",
+      "upperName": "JOEL SILVER",
+      "initials": "Joe"
+    },
+    {
+      "name": "Keanu Reeves",
+      "upperName": "KEANU REEVES",
+      "initials": "Kea"
+    },
+    {
+      "name": "Lana Wachowski",
+      "upperName": "LANA WACHOWSKI",
+      "initials": "Lan"
+    },
+    {
+      "name": "Laurence Fishburne",
+      "upperName": "LAURENCE FISHBURNE",
+      "initials": "Lau"
+    },
+    {
+      "name": "Lilly Wachowski",
+      "upperName": "LILLY WACHOWSKI",
+      "initials": "Lil"
+    }
+  ],
+  "limit": 20000,
+  "returned": 6,
+  "truncated": false
+}

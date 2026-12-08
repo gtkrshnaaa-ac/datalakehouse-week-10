@@ -1,0 +1,17 @@
+{
+  "user": "root",
+  "result": [
+    {
+      "company": "Warner Bros.",
+      "staff": [
+        "Joel Silver",
+        "Lilly Wachowski",
+        "Lana Wachowski"
+      ],
+      "headcount": 3
+    }
+  ],
+  "limit": 20000,
+  "returned": 1,
+  "truncated": false
+}
