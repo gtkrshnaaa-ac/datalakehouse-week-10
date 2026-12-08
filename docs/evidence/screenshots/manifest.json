@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:10:36.734Z",
+  "generated_at": "2026-12-08T09:20:23.511Z",
   "viewport": {
     "width": 1920,
     "height": 1080
@@ -18,7 +18,7 @@
       "width": 1920,
       "height": 1080,
       "bytes": 45672,
-      "captured_at": "2026-12-08T09:10:16.062Z",
+      "captured_at": "2026-12-08T09:20:02.986Z",
       "sha256": "6c9f0611ecdc67ce6056d27caba3325272905a2a61c0447b58c0fe022ecb68ca"
     },
     {
@@ -26,27 +26,27 @@
       "description": "SPARQL editor with the English-label query and the /CHEESE/query endpoint.",
       "width": 1920,
       "height": 1080,
-      "bytes": 82989,
-      "captured_at": "2026-12-08T09:10:17.573Z",
-      "sha256": "6bd0b075ca64e3b2a746f8579226fa11e3c0a8a94ca42f2f4150c373587b1ca6"
+      "bytes": 82474,
+      "captured_at": "2026-12-08T09:20:04.475Z",
+      "sha256": "52bdf6ea205b622b41572e87b518402590ff0b0c33d93036f1e4984f5bd52621"
     },
     {
       "file": "03-fuseki-query-results.jpg",
       "description": "Result table for the ten English-labelled cheeses returned by the query.",
       "width": 1920,
       "height": 1080,
-      "bytes": 146574,
-      "captured_at": "2026-12-08T09:10:19.116Z",
-      "sha256": "aae00496111d9a499e6b6939c581e5e7331e0027a0c159cb4781bc7d9b77d2f0"
+      "bytes": 146791,
+      "captured_at": "2026-12-08T09:20:06.038Z",
+      "sha256": "f74a0d3a32575ceb5bfb7c29546be2adcdb3a15bef7c93afd403d467089709b8"
     },
     {
       "file": "04-arcadedb-login.jpg",
       "description": "ArcadeDB Studio sign-in page at http://localhost:2480.",
       "width": 1920,
       "height": 1080,
-      "bytes": 64210,
-      "captured_at": "2026-12-08T09:10:21.419Z",
-      "sha256": "d8143f3164ee24e52ef1eaf073a9949fafb52d471b2dd425f10004bc8d877a70"
+      "bytes": 64482,
+      "captured_at": "2026-12-08T09:20:08.497Z",
+      "sha256": "2c6d8e5567936869232e43ea9f00d326eda5dacd4a3779a0f0bf9ff6cd068458"
     },
     {
       "file": "05-arcadedb-schema.jpg",
@@ -54,7 +54,7 @@
       "width": 1920,
       "height": 1080,
       "bytes": 99313,
-      "captured_at": "2026-12-08T09:10:26.143Z",
+      "captured_at": "2026-12-08T09:20:13.128Z",
       "sha256": "702c8cecda17adcf080de66e1c9a187369fa294477d2ddf74665dcc06ecc0be4"
     },
     {
@@ -62,27 +62,27 @@
       "description": "OpenCypher ACTED_IN query with the six actor, role, and movie rows.",
       "width": 1920,
       "height": 1080,
-      "bytes": 96865,
-      "captured_at": "2026-12-08T09:10:28.675Z",
-      "sha256": "29be98ff5dfd17884561c3c0c35ac905ff8a0ab4bf57462ea3ba8f00f83be8de"
+      "bytes": 96883,
+      "captured_at": "2026-12-08T09:20:15.740Z",
+      "sha256": "cada924425029e4ce38b632eee877efb753b7adb39c314d954325a131c0eeb1b"
     },
     {
       "file": "07-arcadedb-graph.jpg",
-      "description": "Graph view of the complete movie graph with 10 vertices and 17 edges.",
+      "description": "Graph view of the 17-edge projection with its nine connected vertices; the orphan company remains visible in the schema count.",
       "width": 1920,
       "height": 1080,
-      "bytes": 88578,
-      "captured_at": "2026-12-08T09:10:34.086Z",
-      "sha256": "d72cc32de1cadf16a9b78415b4cff01bea5713977d537169e8c7c5a4a53d4bff"
+      "bytes": 88595,
+      "captured_at": "2026-12-08T09:20:20.899Z",
+      "sha256": "e9111df6d489d0cde3d8a42e9cf684d7a76235837007a48b2dc163f6d33d66b1"
     },
     {
       "file": "08-arcadedb-aggregation.jpg",
       "description": "OpenCypher aggregation of employees by company and department.",
       "width": 1920,
       "height": 1080,
-      "bytes": 82054,
-      "captured_at": "2026-12-08T09:10:35.870Z",
-      "sha256": "61f4ffe4f9e637d4230e9409a8db0f501a9ab5e5630af33d2ba641a611845683"
+      "bytes": 82041,
+      "captured_at": "2026-12-08T09:20:22.667Z",
+      "sha256": "edd2c029dfea4ca79ce632ebc9775f8bcae353067359c4d730495e531d40ae11"
     }
   ]
 }

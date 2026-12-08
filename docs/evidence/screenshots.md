@@ -1,6 +1,6 @@
 # Visual Evidence
 
-Generated at: 2026-12-08T09:10:36.734Z
+Generated at: 2026-12-08T09:20:23.511Z
 
 All screenshots were captured with Playwright 1.65.2 in Docker at 1920x1080 and stored as JPEG quality 80.
 
@@ -18,7 +18,7 @@ Dimensions: 1920x1080. Size: 45672 bytes. SHA-256: `6c9f0611ecdc67ce6056d27caba3
 
 SPARQL editor with the English-label query and the /CHEESE/query endpoint.
 
-Dimensions: 1920x1080. Size: 82989 bytes. SHA-256: `6bd0b075ca64e3b2a746f8579226fa11e3c0a8a94ca42f2f4150c373587b1ca6`.
+Dimensions: 1920x1080. Size: 82474 bytes. SHA-256: `52bdf6ea205b622b41572e87b518402590ff0b0c33d93036f1e4984f5bd52621`.
 
 ![02-fuseki-query-editor.jpg](screenshots/02-fuseki-query-editor.jpg)
 
@@ -26,7 +26,7 @@ Dimensions: 1920x1080. Size: 82989 bytes. SHA-256: `6bd0b075ca64e3b2a746f8579226
 
 Result table for the ten English-labelled cheeses returned by the query.
 
-Dimensions: 1920x1080. Size: 146574 bytes. SHA-256: `aae00496111d9a499e6b6939c581e5e7331e0027a0c159cb4781bc7d9b77d2f0`.
+Dimensions: 1920x1080. Size: 146791 bytes. SHA-256: `f74a0d3a32575ceb5bfb7c29546be2adcdb3a15bef7c93afd403d467089709b8`.
 
 ![03-fuseki-query-results.jpg](screenshots/03-fuseki-query-results.jpg)
 
@@ -34,7 +34,7 @@ Dimensions: 1920x1080. Size: 146574 bytes. SHA-256: `aae00496111d9a499e6b6939c58
 
 ArcadeDB Studio sign-in page at http://localhost:2480.
 
-Dimensions: 1920x1080. Size: 64210 bytes. SHA-256: `d8143f3164ee24e52ef1eaf073a9949fafb52d471b2dd425f10004bc8d877a70`.
+Dimensions: 1920x1080. Size: 64482 bytes. SHA-256: `2c6d8e5567936869232e43ea9f00d326eda5dacd4a3779a0f0bf9ff6cd068458`.
 
 ![04-arcadedb-login.jpg](screenshots/04-arcadedb-login.jpg)
 
@@ -50,15 +50,15 @@ Dimensions: 1920x1080. Size: 99313 bytes. SHA-256: `702c8cecda17adcf080de66e1c9a
 
 OpenCypher ACTED_IN query with the six actor, role, and movie rows.
 
-Dimensions: 1920x1080. Size: 96865 bytes. SHA-256: `29be98ff5dfd17884561c3c0c35ac905ff8a0ab4bf57462ea3ba8f00f83be8de`.
+Dimensions: 1920x1080. Size: 96883 bytes. SHA-256: `cada924425029e4ce38b632eee877efb753b7adb39c314d954325a131c0eeb1b`.
 
 ![06-arcadedb-query-table.jpg](screenshots/06-arcadedb-query-table.jpg)
 
 ## 07-arcadedb-graph.jpg
 
-Graph view of the complete movie graph with 10 vertices and 17 edges.
+Graph view of the 17-edge projection with its nine connected vertices; the orphan company remains visible in the schema count.
 
-Dimensions: 1920x1080. Size: 88578 bytes. SHA-256: `d72cc32de1cadf16a9b78415b4cff01bea5713977d537169e8c7c5a4a53d4bff`.
+Dimensions: 1920x1080. Size: 88595 bytes. SHA-256: `e9111df6d489d0cde3d8a42e9cf684d7a76235837007a48b2dc163f6d33d66b1`.
 
 ![07-arcadedb-graph.jpg](screenshots/07-arcadedb-graph.jpg)
 
@@ -66,6 +66,6 @@ Dimensions: 1920x1080. Size: 88578 bytes. SHA-256: `d72cc32de1cadf16a9b78415b4cf
 
 OpenCypher aggregation of employees by company and department.
 
-Dimensions: 1920x1080. Size: 82054 bytes. SHA-256: `61f4ffe4f9e637d4230e9409a8db0f501a9ab5e5630af33d2ba641a611845683`.
+Dimensions: 1920x1080. Size: 82041 bytes. SHA-256: `edd2c029dfea4ca79ce632ebc9775f8bcae353067359c4d730495e531d40ae11`.
 
 ![08-arcadedb-aggregation.jpg](screenshots/08-arcadedb-aggregation.jpg)
