@@ -55,6 +55,10 @@ export async function databaseExists(database) {
   return payload.result === true;
 }
 
+export async function getServerInfo() {
+  return request("/api/v1/server");
+}
+
 export async function executeCommand(database, language, command, params) {
   return request(`/api/v1/command/${encodeURIComponent(database)}`, {
     method: "POST",
