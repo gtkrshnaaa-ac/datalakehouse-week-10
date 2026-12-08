@@ -1,0 +1,13 @@
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX cheese: <http://data.kasabi.com/dataset/cheese/schema/>
+PREFIX europe: <http://data.kasabi.com/dataset/europe/>
+
+# Cheeses from Cyprus, with an optional certification value.
+SELECT ?cheese ?label ?certification WHERE {
+    ?cheese a cheese:Cheese ;
+            cheese:country europe:cyprus ;
+            rdfs:label ?label .
+    FILTER(lang(?label) = "en")
+    OPTIONAL { ?cheese cheese:certification ?certification }
+}
+ORDER BY ?label

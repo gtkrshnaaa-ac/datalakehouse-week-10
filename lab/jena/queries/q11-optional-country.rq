@@ -1,0 +1,16 @@
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX cheese: <http://data.kasabi.com/dataset/cheese/schema/>
+
+# Optional country labels with a fallback value for unbound rows.
+SELECT ?cheese ?label (COALESCE(?countryLabel, "not declared") AS ?countryName) WHERE {
+    ?cheese a cheese:Cheese ;
+            rdfs:label ?label .
+    FILTER(lang(?label) = "en")
+    OPTIONAL {
+        ?cheese cheese:country ?country .
+        ?country rdfs:label ?countryLabel .
+        FILTER(lang(?countryLabel) = "en")
+    }
+}
+ORDER BY ?label
+LIMIT 15

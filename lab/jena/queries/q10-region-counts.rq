@@ -1,0 +1,13 @@
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX cheese: <http://data.kasabi.com/dataset/cheese/schema/>
+
+# Ten regions with the largest number of labelled cheeses.
+SELECT ?regionLabel (COUNT(?cheese) AS ?cheeses) WHERE {
+    ?cheese a cheese:Cheese ;
+            cheese:region ?region .
+    ?region rdfs:label ?regionLabel .
+    FILTER(lang(?regionLabel) = "en")
+}
+GROUP BY ?regionLabel
+ORDER BY DESC(?cheeses)
+LIMIT 10

@@ -1,0 +1,6 @@
+PREFIX cheese: <http://data.kasabi.com/dataset/cheese/schema/>
+
+# Boolean check for the Halloumi resource.
+ASK {
+    <http://data.kasabi.com/dataset/cheese/halloumi> a cheese:Cheese .
+}

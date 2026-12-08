@@ -1,0 +1,9 @@
+PREFIX cheese: <http://data.kasabi.com/dataset/cheese/schema/>
+
+# Distribution of cheeses by certification scheme.
+SELECT ?certification (COUNT(?cheese) AS ?cheeses) WHERE {
+    ?cheese a cheese:Cheese ;
+            cheese:certification ?certification .
+}
+GROUP BY ?certification
+ORDER BY DESC(?cheeses)

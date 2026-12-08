@@ -1,0 +1,13 @@
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX cheese: <http://data.kasabi.com/dataset/cheese/schema/>
+
+# Countries with at least ten cheeses, using HAVING on an aggregate.
+SELECT ?countryLabel (COUNT(?cheese) AS ?cheeses) WHERE {
+    ?cheese a cheese:Cheese ;
+            cheese:country ?country .
+    ?country rdfs:label ?countryLabel .
+    FILTER(lang(?countryLabel) = "en")
+}
+GROUP BY ?countryLabel
+HAVING (COUNT(?cheese) >= 10)
+ORDER BY DESC(?cheeses)

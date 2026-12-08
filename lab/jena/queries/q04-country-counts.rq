@@ -1,0 +1,12 @@
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX cheese: <http://data.kasabi.com/dataset/cheese/schema/>
+
+# Number of cheeses per country, highest first.
+SELECT ?country ?countryLabel (COUNT(?cheese) AS ?cheeses) WHERE {
+    ?cheese a cheese:Cheese ;
+            cheese:country ?country .
+    ?country rdfs:label ?countryLabel .
+    FILTER(lang(?countryLabel) = "en")
+}
+GROUP BY ?country ?countryLabel
+ORDER BY DESC(?cheeses) ?countryLabel

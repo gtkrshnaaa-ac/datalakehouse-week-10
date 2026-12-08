@@ -1,0 +1,11 @@
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX cheese: <http://data.kasabi.com/dataset/cheese/schema/>
+
+# Language tag distribution across cheese labels.
+SELECT ?language (COUNT(?label) AS ?labels) WHERE {
+    ?cheese a cheese:Cheese ;
+            rdfs:label ?label .
+    BIND(lang(?label) AS ?language)
+}
+GROUP BY ?language
+ORDER BY DESC(?labels)

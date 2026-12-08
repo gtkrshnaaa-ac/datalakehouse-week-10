@@ -1,0 +1,7 @@
+PREFIX cheese: <http://data.kasabi.com/dataset/cheese/schema/>
+
+# All statements that describe the Halloumi resource.
+SELECT ?predicate ?object WHERE {
+    <http://data.kasabi.com/dataset/cheese/halloumi> ?predicate ?object .
+}
+ORDER BY ?predicate

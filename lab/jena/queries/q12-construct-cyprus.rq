@@ -1,0 +1,16 @@
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX cheese: <http://data.kasabi.com/dataset/cheese/schema/>
+PREFIX europe: <http://data.kasabi.com/dataset/europe/>
+
+# Build a small RDF graph of Cypriot cheeses and their English labels.
+CONSTRUCT {
+    ?cheese a cheese:Cheese ;
+            rdfs:label ?label ;
+            cheese:country europe:cyprus .
+}
+WHERE {
+    ?cheese a cheese:Cheese ;
+            cheese:country europe:cyprus ;
+            rdfs:label ?label .
+    FILTER(lang(?label) = "en")
+}

@@ -1,0 +1,6 @@
+PREFIX cheese: <http://data.kasabi.com/dataset/cheese/schema/>
+
+# Total number of resources typed as cheese:Cheese.
+SELECT (COUNT(?cheese) AS ?cheeses) WHERE {
+    ?cheese a cheese:Cheese .
+}

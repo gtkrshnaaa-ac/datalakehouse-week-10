@@ -1,0 +1,4 @@
+PREFIX cheese: <http://data.kasabi.com/dataset/cheese/schema/>
+
+# Lecture baseline: inspect the first ten triples in the graph.
+SELECT * WHERE { ?s ?p ?o } LIMIT 10

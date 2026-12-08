@@ -1,0 +1,11 @@
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX cheese: <http://data.kasabi.com/dataset/cheese/schema/>
+
+# English labels for the first 25 cheese resources in lexical order.
+SELECT ?cheese ?label WHERE {
+    ?cheese a cheese:Cheese ;
+            rdfs:label ?label .
+    FILTER(lang(?label) = "en")
+}
+ORDER BY ?label
+LIMIT 25
