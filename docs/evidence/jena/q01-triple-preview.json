@@ -1,0 +1,159 @@
+{
+  "head": {
+    "vars": [
+      "s",
+      "p",
+      "o"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "s": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/halloumi"
+        },
+        "p": {
+          "type": "uri",
+          "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/Cheese"
+        }
+      },
+      {
+        "s": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/halloumi"
+        },
+        "p": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "o": {
+          "type": "literal",
+          "xml:lang": "el",
+          "value": "Halloumi"
+        }
+      },
+      {
+        "s": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/halloumi"
+        },
+        "p": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "o": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Halloumi"
+        }
+      },
+      {
+        "s": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/halloumi"
+        },
+        "p": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/certification"
+        },
+        "o": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/PDO"
+        }
+      },
+      {
+        "s": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/halloumi"
+        },
+        "p": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/country"
+        },
+        "o": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/cyprus"
+        }
+      },
+      {
+        "s": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/halloumi"
+        },
+        "p": {
+          "type": "uri",
+          "value": "http://www.w3.org/2004/02/skos/core#altLabel"
+        },
+        "o": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Halloumi (cheese)"
+        }
+      },
+      {
+        "s": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/halloumi"
+        },
+        "p": {
+          "type": "uri",
+          "value": "http://www.w3.org/2004/02/skos/core#prefLabel"
+        },
+        "o": {
+          "type": "literal",
+          "xml:lang": "el",
+          "value": "Halloumi"
+        }
+      },
+      {
+        "s": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/halloumi"
+        },
+        "p": {
+          "type": "uri",
+          "value": "http://www.w3.org/2004/02/skos/core#prefLabel"
+        },
+        "o": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Halloumi"
+        }
+      },
+      {
+        "s": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/cyprus"
+        },
+        "p": {
+          "type": "uri",
+          "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/Country"
+        }
+      },
+      {
+        "s": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/cyprus"
+        },
+        "p": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "o": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Cyprus"
+        }
+      }
+    ]
+  }
+}

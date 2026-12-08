@@ -1,0 +1,132 @@
+{
+  "head": {
+    "vars": [
+      "regionLabel",
+      "cheeses"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "regionLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Sardinia"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "21"
+        }
+      },
+      {
+        "regionLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Lombardy"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "19"
+        }
+      },
+      {
+        "regionLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Piedmont"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "17"
+        }
+      },
+      {
+        "regionLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Veneto"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "15"
+        }
+      },
+      {
+        "regionLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Trentino-Alto Adige"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "12"
+        }
+      },
+      {
+        "regionLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Emilia-Romagna"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "4"
+        }
+      },
+      {
+        "regionLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Lazio"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "4"
+        }
+      },
+      {
+        "regionLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Sicily"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "4"
+        }
+      },
+      {
+        "regionLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Apulia"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "3"
+        }
+      },
+      {
+        "regionLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Basilicate"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "3"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "head": {
+    "vars": [
+      "cheese",
+      "label",
+      "countryName"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/abondance"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Abondance"
+        },
+        "countryName": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "France"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/afuegal-pitu"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Afuega'l Pitu"
+        },
+        "countryName": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Spain"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/agri-di-valtorta"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Agrì di Valtorta"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "not declared"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/allgauer-bergkase"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Allgäuer Bergkäse"
+        },
+        "countryName": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Germany"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/allgauer-emmentaler"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Allgäuer Emmentaler"
+        },
+        "countryName": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Germany"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/allgauer-sennalpkase"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Allgäuer Sennalpkäse"
+        },
+        "countryName": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Germany"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/almkase-"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Almkäse "
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "not declared"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/altenburger-ziegenkase"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Altenburger Ziegenkäse"
+        },
+        "countryName": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Germany"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/anevato"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Anevato"
+        },
+        "countryName": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Greece"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/arzua-ulloa"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Arzùa-Ulloa"
+        },
+        "countryName": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Spain"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/asiago"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Asiago"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "not declared"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/asiago-mezzano"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Asiago Mezzano"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "not declared"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/asiago-pressato"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Asiago Pressato"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "not declared"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/asiago-dallevo"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Asiago cheese"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "not declared"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/asiago-mezzano"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Asiago cheese"
+        },
+        "countryName": {
+          "type": "literal",
+          "value": "not declared"
+        }
+      }
+    ]
+  }
+}

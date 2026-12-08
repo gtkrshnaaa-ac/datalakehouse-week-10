@@ -1,0 +1,14 @@
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| s                                                | p                                                            | o                                                      |
+============================================================================================================================================================================
+| <http://data.kasabi.com/dataset/cheese/halloumi> | <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>            | <http://data.kasabi.com/dataset/cheese/schema/Cheese>  |
+| <http://data.kasabi.com/dataset/cheese/halloumi> | <http://www.w3.org/2000/01/rdf-schema#label>                 | "Halloumi"@el                                          |
+| <http://data.kasabi.com/dataset/cheese/halloumi> | <http://www.w3.org/2000/01/rdf-schema#label>                 | "Halloumi"@en                                          |
+| <http://data.kasabi.com/dataset/cheese/halloumi> | <http://data.kasabi.com/dataset/cheese/schema/certification> | <http://data.kasabi.com/dataset/cheese/schema/PDO>     |
+| <http://data.kasabi.com/dataset/cheese/halloumi> | <http://data.kasabi.com/dataset/cheese/schema/country>       | <http://data.kasabi.com/dataset/europe/cyprus>         |
+| <http://data.kasabi.com/dataset/cheese/halloumi> | <http://www.w3.org/2004/02/skos/core#altLabel>               | "Halloumi (cheese)"@en                                 |
+| <http://data.kasabi.com/dataset/cheese/halloumi> | <http://www.w3.org/2004/02/skos/core#prefLabel>              | "Halloumi"@el                                          |
+| <http://data.kasabi.com/dataset/cheese/halloumi> | <http://www.w3.org/2004/02/skos/core#prefLabel>              | "Halloumi"@en                                          |
+| <http://data.kasabi.com/dataset/europe/cyprus>   | <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>            | <http://data.kasabi.com/dataset/cheese/schema/Country> |
+| <http://data.kasabi.com/dataset/europe/cyprus>   | <http://www.w3.org/2000/01/rdf-schema#label>                 | "Cyprus"@en                                            |
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

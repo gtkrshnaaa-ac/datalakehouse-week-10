@@ -1,0 +1,28 @@
+{
+  "head": {
+    "vars": [
+      "cheese",
+      "label",
+      "certification"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/halloumi"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Halloumi"
+        },
+        "certification": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/PDO"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "head": {
+    "vars": [
+      "cheese",
+      "label"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/bra-tenero"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Bra (cheese)"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/bra-tenero"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Bra Tenero"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/canestrato-pugliese"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Canestrato Pugliese"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/casciotta-durbino"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Casciotta d'Urbino"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/fiore-sardo"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Fiore Sardo"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/formaggio-di-fossa-di-sogliano"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Formaggio di Fossa di Sogliano"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/murazzano"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Murazzano"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/pecorino-romano"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Pecorino Romano"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/pecorino-sardo"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Pecorino Sardo"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/pecorino-siciliano"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Pecorino Siciliano"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/pecorino-toscano"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Pecorino Toscano"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/pecorino-di-filiano"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Pecorino di Filiano"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/piacentinu-ennese"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Piacentinu Ennese"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/vastedda-della-valle-del-belice"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Vastedda della Valle del Belìce"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/vastedda-della-valle-del-belice"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Vastedda della valle del Belìce"
+        }
+      }
+    ]
+  }
+}

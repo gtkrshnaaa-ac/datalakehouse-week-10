@@ -1,0 +1,287 @@
+{
+  "head": {
+    "vars": [
+      "cheese",
+      "label"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/abondance"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Abondance"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/afuegal-pitu"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Afuega'l Pitu"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/agri-di-valtorta"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Agrì di Valtorta"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/allgauer-bergkase"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Allgäuer Bergkäse"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/allgauer-emmentaler"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Allgäuer Emmentaler"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/allgauer-sennalpkase"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Allgäuer Sennalpkäse"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/almkase-"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Almkäse "
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/altenburger-ziegenkase"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Altenburger Ziegenkäse"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/anevato"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Anevato"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/arzua-ulloa"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Arzùa-Ulloa"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/asiago"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Asiago"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/asiago-mezzano"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Asiago Mezzano"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/asiago-pressato"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Asiago Pressato"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/asiago-dallevo"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Asiago cheese"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/asiago-mezzano"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Asiago cheese"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/asiago-pressato"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Asiago cheese"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/asiago-dallevo"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Asiago d'Allevo"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/bagoss"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Bagòss"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/banon"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Banon"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/bastardo-del-grappa"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Bastardo del Grappa"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/batzos"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Batzos"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/beacon-fell-traditional-lancashire"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Beacon Fell Traditional Lancashire"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/beaufort"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Beaufort"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/bel-paese"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Bel Paese"
+        }
+      },
+      {
+        "cheese": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/bel-paese"
+        },
+        "label": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Bel Paese (cheese)"
+        }
+      }
+    ]
+  }
+}

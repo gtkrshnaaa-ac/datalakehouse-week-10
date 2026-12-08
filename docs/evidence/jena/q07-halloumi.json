@@ -1,0 +1,97 @@
+{
+  "head": {
+    "vars": [
+      "predicate",
+      "object"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "predicate": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/certification"
+        },
+        "object": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/PDO"
+        }
+      },
+      {
+        "predicate": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/country"
+        },
+        "object": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/cyprus"
+        }
+      },
+      {
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "object": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/Cheese"
+        }
+      },
+      {
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "object": {
+          "type": "literal",
+          "xml:lang": "el",
+          "value": "Halloumi"
+        }
+      },
+      {
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "object": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Halloumi"
+        }
+      },
+      {
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2004/02/skos/core#altLabel"
+        },
+        "object": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Halloumi (cheese)"
+        }
+      },
+      {
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2004/02/skos/core#prefLabel"
+        },
+        "object": {
+          "type": "literal",
+          "xml:lang": "el",
+          "value": "Halloumi"
+        }
+      },
+      {
+        "predicate": {
+          "type": "uri",
+          "value": "http://www.w3.org/2004/02/skos/core#prefLabel"
+        },
+        "object": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Halloumi"
+        }
+      }
+    ]
+  }
+}

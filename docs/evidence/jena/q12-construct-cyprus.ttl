@@ -1,0 +1,30 @@
+PREFIX :             <http://data.kasabi.com/dataset/italy/schema/>
+PREFIX cc:           <http://creativecommons.org/ns#>
+PREFIX cheese:       <http://data.kasabi.com/dataset/cheese/schema/>
+PREFIX dbpedia:      <http://dbpedia.org/resource/>
+PREFIX dc:           <http://purl.org/dc/elements/1.1/>
+PREFIX dcterms:      <http://purl.org/dc/terms/>
+PREFIX europe:       <http://data.kasabi.com/dataset/europe/>
+PREFIX eurostat:     <http://ec.europa.eu/eurostat/ramon/ontologies/geographic.rdf#>
+PREFIX foaf:         <http://xmlns.com/foaf/0.1/>
+PREFIX geo:          <http://www.w3.org/2003/01/geo/wgs84_pos#>
+PREFIX geonames:     <http://www.geonames.org/ontology#>
+PREFIX gn:           <http://www.geonames.org/ontology#>
+PREFIX italy:        <http://data.kasabi.com/dataset/italy/>
+PREFIX italy-schema: <http://data.kasabi.com/dataset/italy/schema/>
+PREFIX java:         <java:com.kasabi.labs.arq.>
+PREFIX kasabi:       <http://data.kasabi.com/dataset/>
+PREFIX nuts:         <http://ec.europa.eu/eurostat/ramon/rdfdata/nuts2008/>
+PREFIX ov:           <http://open.vocab.org/terms/>
+PREFIX owl:          <http://www.w3.org/2002/07/owl#>
+PREFIX rdf:          <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:         <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:         <http://www.w3.org/2004/02/skos/core#>
+PREFIX void:         <http://rdfs.org/ns/void#>
+PREFIX wgs84_pos:    <http://www.w3.org/2003/01/geo/wgs84_pos#>
+PREFIX xsd:          <http://www.w3.org/2001/XMLSchema#>
+
+<http://data.kasabi.com/dataset/cheese/halloumi>
+        rdf:type        cheese:Cheese;
+        rdfs:label      "Halloumi"@en;
+        cheese:country  europe:cyprus .

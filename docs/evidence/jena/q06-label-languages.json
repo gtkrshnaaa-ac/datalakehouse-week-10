@@ -1,0 +1,254 @@
+{
+  "head": {
+    "vars": [
+      "language",
+      "labels"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "language": {
+          "type": "literal",
+          "value": "en"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "310"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "it"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "111"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "fr"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "78"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "es"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "51"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "de"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "36"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "ca"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "30"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "el"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "23"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "nl"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "19"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "pt"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "16"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "pl"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "10"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "zh"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "9"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "ja"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "8"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "sv"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "7"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "sk"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "6"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "ru"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "5"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "da"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "4"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "fi"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "4"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "sl"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "4"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "cs"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "3"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "no"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "3"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "lt"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "2"
+        }
+      },
+      {
+        "language": {
+          "type": "literal",
+          "value": "ga"
+        },
+        "labels": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      }
+    ]
+  }
+}

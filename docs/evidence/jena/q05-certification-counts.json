@@ -1,0 +1,34 @@
+{
+  "head": {
+    "vars": [
+      "certification",
+      "cheeses"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "certification": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/PDO"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "192"
+        }
+      },
+      {
+        "certification": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/PGI"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "39"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "generated_at": "2026-12-08T08:47:07.842Z",
+  "endpoint": "http://jena:3030/CHEESE/query",
+  "dataset": "CHEESE",
+  "triple_count": 7744,
+  "queries": [
+    {
+      "file": "q01-triple-preview.rq",
+      "evidence": "q01-triple-preview.json",
+      "type": "SELECT",
+      "rows": 10,
+      "vars": [
+        "s",
+        "p",
+        "o"
+      ]
+    },
+    {
+      "file": "q02-cheese-labels.rq",
+      "evidence": "q02-cheese-labels.json",
+      "type": "SELECT",
+      "rows": 25,
+      "vars": [
+        "cheese",
+        "label"
+      ]
+    },
+    {
+      "file": "q03-cheese-count.rq",
+      "evidence": "q03-cheese-count.json",
+      "type": "SELECT",
+      "rows": 1,
+      "vars": [
+        "cheeses"
+      ]
+    },
+    {
+      "file": "q04-country-counts.rq",
+      "evidence": "q04-country-counts.json",
+      "type": "SELECT",
+      "rows": 18,
+      "vars": [
+        "country",
+        "countryLabel",
+        "cheeses"
+      ]
+    },
+    {
+      "file": "q05-certification-counts.rq",
+      "evidence": "q05-certification-counts.json",
+      "type": "SELECT",
+      "rows": 2,
+      "vars": [
+        "certification",
+        "cheeses"
+      ]
+    },
+    {
+      "file": "q06-label-languages.rq",
+      "evidence": "q06-label-languages.json",
+      "type": "SELECT",
+      "rows": 22,
+      "vars": [
+        "language",
+        "labels"
+      ]
+    },
+    {
+      "file": "q07-halloumi.rq",
+      "evidence": "q07-halloumi.json",
+      "type": "SELECT",
+      "rows": 8,
+      "vars": [
+        "predicate",
+        "object"
+      ]
+    },
+    {
+      "file": "q08-cyprus-cheeses.rq",
+      "evidence": "q08-cyprus-cheeses.json",
+      "type": "SELECT",
+      "rows": 1,
+      "vars": [
+        "cheese",
+        "label",
+        "certification"
+      ]
+    },
+    {
+      "file": "q09-milk-sources.rq",
+      "evidence": "q09-milk-sources.json",
+      "type": "SELECT",
+      "rows": 4,
+      "vars": [
+        "milkSource",
+        "cheeses"
+      ]
+    },
+    {
+      "file": "q10-region-counts.rq",
+      "evidence": "q10-region-counts.json",
+      "type": "SELECT",
+      "rows": 10,
+      "vars": [
+        "regionLabel",
+        "cheeses"
+      ]
+    },
+    {
+      "file": "q11-optional-country.rq",
+      "evidence": "q11-optional-country.json",
+      "type": "SELECT",
+      "rows": 15,
+      "vars": [
+        "cheese",
+        "label",
+        "countryName"
+      ]
+    },
+    {
+      "file": "q12-construct-cyprus.rq",
+      "evidence": "q12-construct-cyprus.ttl",
+      "type": "CONSTRUCT",
+      "bytes": 1663
+    },
+    {
+      "file": "q13-ask-halloumi.rq",
+      "evidence": "q13-ask-halloumi.json",
+      "type": "ASK",
+      "value": true
+    },
+    {
+      "file": "q14-pdo-sheep-milk.rq",
+      "evidence": "q14-pdo-sheep-milk.json",
+      "type": "SELECT",
+      "rows": 15,
+      "vars": [
+        "cheese",
+        "label"
+      ]
+    },
+    {
+      "file": "q15-large-countries.rq",
+      "evidence": "q15-large-countries.json",
+      "type": "SELECT",
+      "rows": 5,
+      "vars": [
+        "countryLabel",
+        "cheeses"
+      ]
+    }
+  ]
+}

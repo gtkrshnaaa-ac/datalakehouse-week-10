@@ -1,0 +1,301 @@
+{
+  "head": {
+    "vars": [
+      "country",
+      "countryLabel",
+      "cheeses"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/france"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "France"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "51"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/spain"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Spain"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "28"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/greece"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Greece"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "21"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/united-kingdom"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "United Kingdom"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "15"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/portugal"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Portugal"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "12"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/germany"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Germany"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "8"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/austria"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Austria"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "6"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/netherlands"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Netherlands"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "6"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/slovakia"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Slovakia"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "6"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/poland"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Poland"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "5"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/denmark"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Denmark"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "4"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/slovenia"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Slovenia"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "4"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/czech-republic"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Czech Republic"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "3"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/belgium"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Belgium"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "2"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/lithuania"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Lithuania"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "2"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/cyprus"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Cyprus"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/ireland"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Ireland"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      },
+      {
+        "country": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/europe/sweden"
+        },
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Sweden"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      }
+    ]
+  }
+}

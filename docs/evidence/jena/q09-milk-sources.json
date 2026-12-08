@@ -1,0 +1,56 @@
+{
+  "head": {
+    "vars": [
+      "milkSource",
+      "cheeses"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "milkSource": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/CowMilk"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "63"
+        }
+      },
+      {
+        "milkSource": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/SheepMilk"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "25"
+        }
+      },
+      {
+        "milkSource": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/GoatMilk"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "16"
+        }
+      },
+      {
+        "milkSource": {
+          "type": "uri",
+          "value": "http://data.kasabi.com/dataset/cheese/schema/MixedMilk"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "14"
+        }
+      }
+    ]
+  }
+}

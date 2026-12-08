@@ -1,0 +1,72 @@
+{
+  "head": {
+    "vars": [
+      "countryLabel",
+      "cheeses"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "France"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "51"
+        }
+      },
+      {
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Spain"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "28"
+        }
+      },
+      {
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Greece"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "21"
+        }
+      },
+      {
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "United Kingdom"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "15"
+        }
+      },
+      {
+        "countryLabel": {
+          "type": "literal",
+          "xml:lang": "en",
+          "value": "Portugal"
+        },
+        "cheeses": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "12"
+        }
+      }
+    ]
+  }
+}
