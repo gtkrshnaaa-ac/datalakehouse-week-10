@@ -20,6 +20,7 @@ Turn the verified laboratory into a public academic submission with a complete R
 - [x] Authored text contains no em dashes, emojis, or generation markers
 - [x] Full test suite passes and evidence is regenerated
 - [x] `devv` and `main` are pushed with clean working trees
+- [x] Lecture notes source PDF is included with attribution
 
 ## Context / Notes
 - Target files: `README.md`, `docs/`, `LICENSE`, `THIRD_PARTY_NOTICES.md`, `CITATION.cff`, task records
