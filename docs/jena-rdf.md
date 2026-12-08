@@ -18,7 +18,7 @@ Its own `dcterms:license` statement identifies the data as CC BY-SA 3.0.
 After loading, the default graph contains 7,744 triples. The graph has:
 
 - 271 resources typed as `cheese:Cheese`
-- 18 countries with at least one cheese
+- 20 distinct country resources, 18 of which have an English label
 - 2 certification schemes: PDO (192 cheeses) and PGI (39 cheeses)
 - 22 language tags across cheese labels
 - 4 declared milk source classes
@@ -105,7 +105,7 @@ file against the HTTP endpoint and writes the complete result to
 | `q01-triple-preview.rq` | SELECT | Inspect the first ten triples | 10 rows |
 | `q02-cheese-labels.rq` | SELECT | List English cheese labels in lexical order | 25 rows |
 | `q03-cheese-count.rq` | SELECT | Count `cheese:Cheese` resources | 271 |
-| `q04-country-counts.rq` | SELECT | Count cheeses per country | 18 rows |
+| `q04-country-counts.rq` | SELECT | Count labelled cheeses per country | 18 rows |
 | `q05-certification-counts.rq` | SELECT | Count PDO and PGI cheeses | PDO 192, PGI 39 |
 | `q06-label-languages.rq` | SELECT | Count labels per language tag | 22 rows |
 | `q07-halloumi.rq` | SELECT | List every statement about Halloumi | 8 rows |
@@ -122,7 +122,10 @@ file against the HTTP endpoint and writes the complete result to
 
 The country distribution is dominated by France, Spain, and Greece. This is a
 property of the source dataset, not a conclusion about European cheese
-production in general.
+production in general. The table contains the 18 country resources that have an
+English label. Two additional country resources are referenced by cheeses but
+have no English label, which is why the graph has 20 distinct country objects
+and this table has 18 rows.
 
 | Country | Cheeses |
 | --- | ---: |
