@@ -35,7 +35,7 @@ const descriptions = new Map([
   ],
   [
     "07-arcadedb-graph.jpg",
-    "Graph view of the complete movie graph with 10 vertices and 17 edges.",
+    "Graph view of the 17-edge projection with its nine connected vertices; the orphan company remains visible in the schema count.",
   ],
   [
     "08-arcadedb-aggregation.jpg",

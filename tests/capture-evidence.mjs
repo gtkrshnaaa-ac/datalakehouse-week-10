@@ -68,7 +68,11 @@ async function main() {
 
   await page.goto(`${JENA_URL}/#/dataset/CHEESE/query`, { waitUntil: "networkidle" });
   await page.locator(".CodeMirror").waitFor();
-  await page.addStyleTag({ content: ".toast-container { display: none !important; }" });
+  await page.addStyleTag({
+    content:
+      ".toast-container { display: none !important; } " +
+      ".yasr_btn.select_geo { display: none !important; }",
+  });
   await page.locator("#sparql-endpoint").fill("/CHEESE/query");
   await page.locator("#sparql-endpoint").press("Enter");
   await setCodeMirrorValue(page, jenaQuery);

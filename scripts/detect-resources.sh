@@ -79,7 +79,11 @@ arcadedb_mem_mb="$(allocate_mem 0.35)"
 tools_mem_mb="$(allocate_mem 0.10)"
 playwright_mem_mb="$(allocate_mem 0.25)"
 
-password="${ARCADEDB_ROOT_PASSWORD:-arcadedb-lab-07}"
+password="${ARCADEDB_ROOT_PASSWORD:-}"
+if [[ -z "${password}" && -f .env ]]; then
+    password="$(awk -F= '/^ARCADEDB_ROOT_PASSWORD=/{print $2}' .env)"
+fi
+password="${password:-arcadedb-lab-07}"
 timestamp="$(date -u +"%Y-%m-%dT%H:%M:%SZ")"
 
 umask 077
