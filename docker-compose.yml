@@ -1,0 +1,70 @@
+name: dlh10
+
+services:
+  jena:
+    build:
+      context: ./docker/jena
+      args:
+        JENA_VERSION: "6.3.0"
+    image: dlh10-jena:6.3.0
+    container_name: dlh10-jena
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3030:3030"
+    environment:
+      JENA_DATA_DIR: /data
+      JENA_DATASET: /CHEESE
+      JENA_SOURCE: /lab/data/cheeses-0.1.ttl
+    volumes:
+      - jena-data:/data
+      - ./lab/jena/data:/lab/data:ro
+    cpus: "${JENA_CPUS:?run ./deploy.sh to generate runtime limits}"
+    mem_limit: "${JENA_MEM_MB:?run ./deploy.sh to generate runtime limits}m"
+    memswap_limit: "${JENA_MEM_MB:?run ./deploy.sh to generate runtime limits}m"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:3030/ >/dev/null || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+      start_period: 15s
+    networks:
+      - lab
+
+  arcadedb:
+    image: arcadedata/arcadedb:26.11.1
+    container_name: dlh10-arcadedb
+    hostname: dlh10-arcadedb
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:2480:2480"
+    environment:
+      ARCADEDB_SETTINGS: >-
+        -Darcadedb.server.rootPassword=${ARCADEDB_ROOT_PASSWORD:-arcadedb-lab-07}
+        -Darcadedb.server.databaseDirectory=/home/arcadedb/databases
+    volumes:
+      - arcadedb-databases:/home/arcadedb/databases
+      - arcadedb-config:/home/arcadedb/config
+    cpus: "${ARCADEDB_CPUS:?run ./deploy.sh to generate runtime limits}"
+    mem_limit: "${ARCADEDB_MEM_MB:?run ./deploy.sh to generate runtime limits}m"
+    memswap_limit: "${ARCADEDB_MEM_MB:?run ./deploy.sh to generate runtime limits}m"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://localhost:2480/api/v1/ready || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+      start_period: 20s
+    networks:
+      - lab
+
+networks:
+  lab:
+    name: dlh10-net
+    driver: bridge
+
+volumes:
+  jena-data:
+    name: dlh10-jena-data
+  arcadedb-databases:
+    name: dlh10-arcadedb-databases
+  arcadedb-config:
+    name: dlh10-arcadedb-config
